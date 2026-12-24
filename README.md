@@ -216,6 +216,6 @@ belajar resmi:
 
 ## Lisensi
 
-Lisensi **belum ditentukan**. Kode di repo ini belum diberi lisensi open
-source, jadi hak cipta tetap pada pemiliknya dan penggunaan ulang di luar
-melihat-lihat memerlukan izin pemilik repo.
+Jemara dirilis di bawah [Lisensi MIT](LICENSE). Kamu bebas memakai,
+menyalin, mengubah, dan menyebarkan kode ini, termasuk untuk keperluan
+komersial, selama pemberitahuan hak cipta dan lisensinya tetap disertakan.
