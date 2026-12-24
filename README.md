@@ -47,22 +47,16 @@ Ada dua peran pengguna:
 
 ![Kamus Isyarat Jemara di desktop](docs/screenshots/desktop-kamus.png)
 
-**Dashboard belajar**
-
-![Dashboard belajar Jemara di desktop](docs/screenshots/desktop-dashboard.png)
-
 ### Mobile
 
 <table>
   <tr>
     <td align="center"><strong>Landing page</strong></td>
     <td align="center"><strong>Kamus Isyarat</strong></td>
-    <td align="center"><strong>Dashboard belajar</strong></td>
   </tr>
   <tr>
     <td><img src="docs/screenshots/mobile-landing.png" alt="Landing page Jemara di mobile" width="260" /></td>
     <td><img src="docs/screenshots/mobile-kamus.png" alt="Kamus Isyarat Jemara di mobile" width="260" /></td>
-    <td><img src="docs/screenshots/mobile-dashboard.png" alt="Dashboard belajar Jemara di mobile" width="260" /></td>
   </tr>
 </table>
 
