@@ -37,28 +37,13 @@ Ada dua peran pengguna:
 
 ## Tampilan
 
-### Desktop
-
 **Landing page**
 
-![Landing page Jemara di desktop](docs/screenshots/desktop-landing.png)
+![Landing page Jemara](docs/screenshots/desktop-landing.png)
 
 **Kamus Isyarat**
 
-![Kamus Isyarat Jemara di desktop](docs/screenshots/desktop-kamus.png)
-
-### Mobile
-
-<table>
-  <tr>
-    <td align="center"><strong>Landing page</strong></td>
-    <td align="center"><strong>Kamus Isyarat</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/mobile-landing.png" alt="Landing page Jemara di mobile" width="260" /></td>
-    <td><img src="docs/screenshots/mobile-kamus.png" alt="Kamus Isyarat Jemara di mobile" width="260" /></td>
-  </tr>
-</table>
+![Kamus Isyarat Jemara](docs/screenshots/desktop-kamus.png)
 
 ## Fitur
 
@@ -184,7 +169,7 @@ jemara/
 ├── scripts/
 │   └── create-admin.ts     # Membuat akun admin pertama dari env
 └── docs/
-    └── screenshots/        # Screenshot desktop dan mobile untuk README
+    └── screenshots/        # Screenshot web untuk README
 ```
 
 Data pengguna (database SQLite dan foto profil) tersimpan di folder
