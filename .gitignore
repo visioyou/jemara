@@ -1,0 +1,21 @@
+# Dependensi dan hasil build
+node_modules/
+dist/
+
+# Data lokal Jemara: database SQLite dan foto profil pengguna.
+# Jangan pernah di-commit, isinya data pengguna.
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Environment dan rahasia
+.env
+.env.*
+!.env.example
+
+# Lain-lain
+.DS_Store
+*.log
